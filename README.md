@@ -1,4 +1,5 @@
 # semver-bump
+[![OpenSSF Best Practices](https://www.bestpractices.dev/project/19047/badge)](https://www.bestpractices.dev/projects/19047>)
 
 A tiny, dependency-free command-line tool for bumping
 [semantic version](https://semver.org/) numbers.
